@@ -4024,7 +4024,7 @@
 		(uuid "439c20cb-60cb-4c90-8f56-bc76492292cd")
 	)
 	(bus_entry
-		(at 38.1 118.11)
+		(at 31.75 118.11)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -4159,7 +4159,7 @@
 		(uuid "f73e5be9-7814-4a88-93aa-785f7f3b4a05")
 	)
 	(bus_entry
-		(at 38.1 120.65)
+		(at 31.75 120.65)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -4319,7 +4319,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 165.1) (xy 60.96 161.29)
+			(xy 63.5 165.1) (xy 63.5 161.29)
 		)
 		(stroke
 			(width 0)
@@ -4439,7 +4439,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 165.1) (xy 60.96 165.1)
+			(xy 46.99 165.1) (xy 63.5 165.1)
 		)
 		(stroke
 			(width 0)
@@ -4669,7 +4669,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 120.65) (xy 49.53 120.65)
+			(xy 34.29 120.65) (xy 43.18 120.65)
 		)
 		(stroke
 			(width 0)
@@ -4999,7 +4999,7 @@
 	)
 	(bus
 		(pts
-			(xy 38.1 118.11) (xy 38.1 120.65)
+			(xy 31.75 118.11) (xy 31.75 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5026,16 +5026,6 @@
 			(type default)
 		)
 		(uuid "69d19f04-d715-4d3b-8604-58841770a079")
-	)
-	(wire
-		(pts
-			(xy 57.15 120.65) (xy 64.77 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6abd5b3a-8add-4d42-962a-e362e7e22085")
 	)
 	(wire
 		(pts
@@ -5079,7 +5069,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 151.13) (xy 64.77 151.13)
+			(xy 63.5 151.13) (xy 64.77 151.13)
 		)
 		(stroke
 			(width 0)
@@ -5106,6 +5096,16 @@
 			(type default)
 		)
 		(uuid "70af7227-dd7d-4772-94fc-f0bfa948144d")
+	)
+	(wire
+		(pts
+			(xy 50.8 123.19) (xy 64.77 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "718fd886-4d42-461f-99ea-04c212f92268")
 	)
 	(wire
 		(pts
@@ -5239,7 +5239,7 @@
 	)
 	(bus
 		(pts
-			(xy 38.1 118.11) (xy 38.1 115.57)
+			(xy 31.75 118.11) (xy 31.75 115.57)
 		)
 		(stroke
 			(width 0)
@@ -5589,7 +5589,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 147.32) (xy 54.61 147.32)
+			(xy 63.5 147.32) (xy 54.61 147.32)
 		)
 		(stroke
 			(width 0)
@@ -5729,7 +5729,7 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 123.19) (xy 49.53 123.19)
+			(xy 34.29 123.19) (xy 43.18 123.19)
 		)
 		(stroke
 			(width 0)
@@ -6039,6 +6039,16 @@
 	)
 	(wire
 		(pts
+			(xy 50.8 120.65) (xy 64.77 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d31d512c-4136-4f9e-a258-b5f432b26ce4")
+	)
+	(wire
+		(pts
 			(xy 125.73 143.51) (xy 115.57 143.51)
 		)
 		(stroke
@@ -6069,7 +6079,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 161.29) (xy 64.77 161.29)
+			(xy 63.5 161.29) (xy 64.77 161.29)
 		)
 		(stroke
 			(width 0)
@@ -6209,7 +6219,7 @@
 	)
 	(bus
 		(pts
-			(xy 38.1 115.57) (xy 35.56 115.57)
+			(xy 31.75 115.57) (xy 29.21 115.57)
 		)
 		(stroke
 			(width 0)
@@ -6369,7 +6379,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 151.13) (xy 60.96 147.32)
+			(xy 63.5 151.13) (xy 63.5 147.32)
 		)
 		(stroke
 			(width 0)
@@ -6456,16 +6466,6 @@
 			(type default)
 		)
 		(uuid "fefa8142-2017-445b-abce-0c245749ac38")
-	)
-	(wire
-		(pts
-			(xy 57.15 123.19) (xy 64.77 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ffecfeed-c102-4443-acf6-8c2d3021cbdf")
 	)
 	(label "FLASH_IO3"
 		(at 52.07 143.51 0)
@@ -6697,8 +6697,18 @@
 		)
 		(uuid "8c3843a2-2d07-413c-97b7-9a8ecb09bdbd")
 	)
+	(label "MCU_USB_DP"
+		(at 50.8 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99e25a08-f53d-4022-bb32-11667b416adc")
+	)
 	(label "USB.DN"
-		(at 40.64 120.65 0)
+		(at 34.29 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6818,7 +6828,7 @@
 		(uuid "bd407f72-cfa4-409d-8bb6-9c5deddd298a")
 	)
 	(label "USB.DP"
-		(at 40.64 123.19 0)
+		(at 34.29 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6856,6 +6866,16 @@
 			(justify right bottom)
 		)
 		(uuid "dc40a4a5-4930-467f-9a9c-26c5664c1229")
+	)
+	(label "MCU_USB_DN"
+		(at 50.8 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de88a6ac-5824-44a5-9b69-2728ba89ac30")
 	)
 	(label "LCD.IO3"
 		(at 152.4 130.81 180)
@@ -6997,7 +7017,7 @@
 	)
 	(hierarchical_label "USB{DP DN}"
 		(shape bidirectional)
-		(at 35.56 115.57 180)
+		(at 29.21 115.57 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7029,7 +7049,7 @@
 		(dnp no)
 		(uuid "0007892c-da5a-4047-aa1a-82b22937ba3d")
 		(property "Reference" "R316"
-			(at 124.714 129.794 90)
+			(at 123.952 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7038,8 +7058,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 129.794 90)
+		(property "Value" "27"
+			(at 134.62 129.794 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7048,7 +7068,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 132.588 90)
 			(hide yes)
 			(show_name no)
@@ -8849,7 +8869,7 @@
 		(dnp no)
 		(uuid "43da8a9b-b03e-4d25-9319-66b825df2302")
 		(property "Reference" "R315"
-			(at 124.714 127.254 90)
+			(at 123.952 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8858,8 +8878,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 127.254 90)
+		(property "Value" "27"
+			(at 134.62 127.254 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8868,7 +8888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 130.048 90)
 			(hide yes)
 			(show_name no)
@@ -8928,7 +8948,7 @@
 		(dnp no)
 		(uuid "4563944e-967e-4b5f-946b-a84a0bc7fe75")
 		(property "Reference" "R314"
-			(at 124.714 124.714 90)
+			(at 123.952 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8937,8 +8957,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 124.714 90)
+		(property "Value" "27"
+			(at 134.62 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8947,7 +8967,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 127.508 90)
 			(hide yes)
 			(show_name no)
@@ -9379,7 +9399,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 53.34 120.65 90)
+		(at 46.99 120.65 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9389,7 +9409,7 @@
 		(dnp no)
 		(uuid "4f320db7-d615-4479-9264-c77c73fe1ca9")
 		(property "Reference" "R305"
-			(at 53.34 115.57 90)
+			(at 46.99 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9398,8 +9418,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 53.34 118.11 90)
+		(property "Value" "27"
+			(at 46.99 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9408,8 +9428,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 53.34 122.428 90)
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
+			(at 46.99 122.428 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9420,7 +9440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 120.65 0)
+			(at 46.99 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9431,7 +9451,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 53.34 120.65 0)
+			(at 46.99 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10060,7 +10080,7 @@
 		(dnp no)
 		(uuid "6a348618-cfec-414d-b6b1-9bd8c9698a6f")
 		(property "Reference" "R312"
-			(at 124.714 119.634 90)
+			(at 123.952 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10069,8 +10089,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 119.634 90)
+		(property "Value" "27"
+			(at 134.62 119.634 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10079,7 +10099,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 122.428 90)
 			(hide yes)
 			(show_name no)
@@ -10220,7 +10240,7 @@
 		(dnp no)
 		(uuid "70eac6a5-01a3-401c-ac83-1169c30998cf")
 		(property "Reference" "R313"
-			(at 124.714 122.174 90)
+			(at 123.952 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10229,8 +10249,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 122.174 90)
+		(property "Value" "27"
+			(at 134.62 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10239,7 +10259,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 124.968 90)
 			(hide yes)
 			(show_name no)
@@ -10453,7 +10473,7 @@
 		(dnp no)
 		(uuid "733b2b12-1adb-4a1c-9b5d-87031be82477")
 		(property "Reference" "R309"
-			(at 124.714 106.934 90)
+			(at 123.952 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10462,8 +10482,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 106.934 90)
+		(property "Value" "27"
+			(at 134.62 106.934 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10472,7 +10492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 109.728 90)
 			(hide yes)
 			(show_name no)
@@ -10542,7 +10562,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7µF 16V"
+		(property "Value" "4.7µF 6.3V"
 			(at 112.522 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10553,7 +10573,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "EasyEDA:C_0402_1005Metric_wide_for_rp2350"
 			(at 110.1852 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -11741,7 +11761,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7µF 16V"
+		(property "Value" "4.7µF 6.3V"
 			(at 84.328 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11752,7 +11772,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "EasyEDA:C_0402_1005Metric_wide_for_rp2350"
 			(at 86.6648 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11802,7 +11822,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 53.34 123.19 90)
+		(at 46.99 123.19 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11813,7 +11833,7 @@
 		(dnp no)
 		(uuid "a1f48efe-b8d5-4502-bc3a-228c722dc29e")
 		(property "Reference" "R306"
-			(at 53.34 125.984 90)
+			(at 46.99 125.984 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11822,8 +11842,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 53.34 128.524 90)
+		(property "Value" "27"
+			(at 46.99 128.524 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11832,8 +11852,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 53.34 121.412 90)
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
+			(at 46.99 121.412 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11844,7 +11864,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 123.19 0)
+			(at 46.99 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11855,7 +11875,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 53.34 123.19 0)
+			(at 46.99 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12608,7 +12628,7 @@
 		(dnp no)
 		(uuid "ccf1e7d5-abf4-453d-ac2c-e208e8c4e750")
 		(property "Reference" "R319"
-			(at 124.714 142.494 90)
+			(at 123.952 142.494 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12617,8 +12637,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 142.494 90)
+		(property "Value" "27"
+			(at 134.62 142.494 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12627,7 +12647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 145.288 90)
 			(hide yes)
 			(show_name no)
@@ -12930,7 +12950,7 @@
 		(dnp no)
 		(uuid "dae68906-db21-4f4a-855f-5fdc45c721a2")
 		(property "Reference" "R318"
-			(at 124.714 139.954 90)
+			(at 123.952 139.954 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12939,8 +12959,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 139.954 90)
+		(property "Value" "27"
+			(at 134.62 139.954 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12949,7 +12969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 142.748 90)
 			(hide yes)
 			(show_name no)
@@ -13009,7 +13029,7 @@
 		(dnp no)
 		(uuid "dc82fb98-c751-4a37-8fd1-0ea127406b1d")
 		(property "Reference" "R317"
-			(at 124.714 137.414 90)
+			(at 123.952 137.414 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13018,8 +13038,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 137.414 90)
+		(property "Value" "27"
+			(at 134.62 137.414 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13028,7 +13048,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 140.208 90)
 			(hide yes)
 			(show_name no)
@@ -13488,7 +13508,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7µF 16V"
+		(property "Value" "4.7µF 6.3V"
 			(at 56.642 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13499,7 +13519,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 58.7248 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -13717,7 +13737,7 @@
 		(dnp no)
 		(uuid "f9044a89-9047-417d-8e0b-bf97068345a4")
 		(property "Reference" "R310"
-			(at 124.714 109.474 90)
+			(at 123.952 109.474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13726,8 +13746,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 109.474 90)
+		(property "Value" "27"
+			(at 134.62 109.474 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13736,7 +13756,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 112.268 90)
 			(hide yes)
 			(show_name no)
@@ -13796,7 +13816,7 @@
 		(dnp no)
 		(uuid "fa537cbf-7775-4270-94a6-e90bdc2e9849")
 		(property "Reference" "R311"
-			(at 124.714 114.554 90)
+			(at 123.952 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13805,8 +13825,8 @@
 				)
 			)
 		)
-		(property "Value" "27R"
-			(at 134.366 114.554 90)
+		(property "Value" "27"
+			(at 134.62 114.554 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13815,7 +13835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "EasyEDA:R_0201_0603Metric_fixed"
 			(at 129.54 117.348 90)
 			(hide yes)
 			(show_name no)
