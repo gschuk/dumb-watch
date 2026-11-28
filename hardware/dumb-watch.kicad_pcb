@@ -27250,7 +27250,7 @@
 					(justify left)
 				)
 			)
-			(table_cell "Min Leiterbahn/Abstand: "
+			(table_cell ""
 				(start 16.242615 29.791903)
 				(end 58.50726 33.923321)
 				(margins 1.0025 1.0025 1.0025 1.0025)
@@ -27265,7 +27265,7 @@
 					(justify left)
 				)
 			)
-			(table_cell "2147,4836 mm / 2147,4836 mm"
+			(table_cell ""
 				(start 58.50726 29.791903)
 				(end 99.564285 33.923321)
 				(margins 1.0025 1.0025 1.0025 1.0025)

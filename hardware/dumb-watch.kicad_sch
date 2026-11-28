@@ -486,7 +486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 270.51 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -565,7 +565,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 270.51 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -644,7 +644,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 270.51 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -800,7 +800,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 270.51 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -883,7 +883,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB{DP DM}" bidirectional
+		(pin "USB{DP DN}" bidirectional
 			(at 107.95 91.44 0)
 			(uuid "ebdbc842-9329-47bd-915e-07e38e1082e5")
 			(effects
@@ -999,7 +999,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB{DP DM}" bidirectional
+		(pin "USB{DP DN}" bidirectional
 			(at 120.65 91.44 180)
 			(uuid "87c80563-033d-4d7f-8f06-7304a728e1a5")
 			(effects
