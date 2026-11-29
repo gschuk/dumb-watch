@@ -1864,6 +1864,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Entkopplungskondensator\nentfällt aus Platzgründen\n-> Durch engen Aufbau aus-\nreichend Kapazität in der Nähe"
+		(exclude_from_sim no)
+		(at 161.036 85.598 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2c9047bf-e02a-4978-96f7-75f81eeb5cd1")
+	)
 	(text "ca. 40mA"
 		(exclude_from_sim no)
 		(at 153.416 121.158 0)
@@ -5145,11 +5155,11 @@
 		(at 182.88 85.09 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+		(exclude_from_sim yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "b399a981-58a2-4117-a8fe-442279c4ed5c")
 		(property "Reference" "C603"
 			(at 185.928 83.82 0)
