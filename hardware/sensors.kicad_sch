@@ -1791,16 +1791,22 @@
 		(uuid "c310abc5-352a-410e-8103-718809545f4c")
 	)
 	(junction
+		(at 180.34 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cdbdef7a-84ff-4541-a2cb-1b9bd2255c02")
+	)
+	(junction
 		(at 180.34 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ceff4547-baec-4847-9559-2e3cda1b7ddc")
 	)
 	(junction
-		(at 180.34 113.03)
+		(at 186.69 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e11b62b0-8ddc-41cc-914d-108b3010bb3a")
+		(uuid "e0aa7066-9eaf-4efe-ab7d-2fe7c9eee355")
 	)
 	(junction
 		(at 55.88 74.93)
@@ -1829,10 +1835,6 @@
 	(no_connect
 		(at 175.26 105.41)
 		(uuid "a3a67ad6-552a-47ba-b912-cc85f8723d48")
-	)
-	(no_connect
-		(at 175.26 102.87)
-		(uuid "d66ec35f-20f2-436f-a964-5edeb387c3b4")
 	)
 	(no_connect
 		(at 102.87 104.14)
@@ -2136,6 +2138,16 @@
 	)
 	(wire
 		(pts
+			(xy 175.26 102.87) (xy 186.69 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6db0ea53-580c-4517-9670-c8143bcc3d4f")
+	)
+	(wire
+		(pts
 			(xy 229.87 100.33) (xy 233.68 100.33)
 		)
 		(stroke
@@ -2396,13 +2408,33 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 111.76) (xy 180.34 113.03)
+			(xy 186.69 113.03) (xy 180.34 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b33a9bc3-d1e3-419f-9850-6bb5d7e17bb0")
+	)
+	(wire
+		(pts
+			(xy 186.69 100.33) (xy 186.69 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b3cd85b0-78f0-4f43-9841-0082de3c197d")
+	)
+	(wire
+		(pts
+			(xy 186.69 102.87) (xy 186.69 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8ae61f9-b984-4ed3-a33f-502904930d0f")
 	)
 	(wire
 		(pts
@@ -3325,7 +3357,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 180.34 111.76 0)
+		(at 186.69 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3335,7 +3367,7 @@
 		(dnp no)
 		(uuid "465b4080-4fd9-4ceb-b252-c811d4bb5dd0")
 		(property "Reference" "#PWR0411"
-			(at 180.34 115.57 0)
+			(at 186.69 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3346,7 +3378,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 180.34 107.442 0)
+			(at 186.69 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3356,7 +3388,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 111.76 0)
+			(at 186.69 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3367,7 +3399,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 111.76 0)
+			(at 186.69 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3378,7 +3410,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 180.34 111.76 0)
+			(at 186.69 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
