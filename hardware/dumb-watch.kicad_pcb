@@ -269,12 +269,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/f4d51b60-bb45-4ada-99ca-a3af8ecfc80c")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "A1" "B1" "A2" "B2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -581,12 +575,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/a1f48efe-b8d5-4502-bc3a-228c722dc29e")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -736,12 +724,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/0283067a-9f3b-4fc9-bc87-fa19ce845d5b")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -918,12 +900,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/4cf0e25f-8561-4270-89a7-7f7acbb822ea")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1107,7 +1083,7 @@
 			(uuid "f699e0ed-b94f-43b3-a8ec-72a2be01bf5a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1178,12 +1154,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/18f5bcb6-f21b-44ca-b507-fca0302dd900")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(zone_connect 1)
 		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -1463,12 +1433,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/216c224e-beaf-439c-9c91-bd6ee10c812b")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1622,12 +1586,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/fad5cdcb-7745-4ab7-8b67-ac1b24e1f1f5")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1804,12 +1762,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/62fd6c97-8533-4be9-bb0d-7476c965e667")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1992,12 +1944,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/7773935a-e845-413e-aa1d-7975e69fd7df")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2151,12 +2097,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/dac559bf-980a-4736-bafd-b3eaffc3bb60")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2310,12 +2250,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/ced8d340-2f35-4043-b6eb-f5f28d06b4ab")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2469,12 +2403,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/9b3814e3-6e41-47b9-84d5-2c8b82596d19")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2627,12 +2555,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/c5f6b5bd-b11b-4ca6-874b-d30ce187f9b8")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2897,12 +2819,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/bd08e5eb-36a4-4cb0-a62a-762884dac9db")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3056,12 +2972,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/affe21ca-0c2b-4c18-9cac-24870623e798")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3215,12 +3125,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/ccf1e7d5-abf4-453d-ac2c-e208e8c4e750")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3369,12 +3273,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/fb9b3556-96ae-4fc1-8d0f-9b857cfaec39")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3639,12 +3537,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/2a1e372a-5df6-4ab5-813e-9587bd45e4f1")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3847,12 +3739,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/1ee57122-f1da-4bda-a675-27b9b21a5919")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "4" "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4217,12 +4103,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/c363331d-2849-4aa1-bede-e20ef7fd70f7")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4376,12 +4256,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/7f80b73a-3c1b-4bc4-a818-887213321054")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4584,14 +4458,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/88eec1bb-e94b-464e-adc9-f9c0f23ce02c")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "A1B12" "A4B9" "B8" "A5" "B7" "A6" "A7" "B6" "A8" "B5" "B4A9" "B1A12"
-					"13" "14"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4974,12 +4840,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/363c5c1c-6c13-42c9-a513-5ffc01d71067")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5133,12 +4993,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/3e57a55a-491a-4ec9-8df4-941a8cfc5779")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5292,12 +5146,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/96a6c765-5e21-4e39-a8d1-90ddc3f0e4d6")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5451,12 +5299,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/df11b076-b619-4624-8502-b983dd23b15e")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5609,12 +5451,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/62a219c8-c1c2-4829-a006-ae99e267f112")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5902,12 +5738,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/1d21d518-0a18-4033-bb14-9fdfacaecf5e")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "5" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6210,12 +6040,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/b39da21f-c654-4c00-9c8c-82552c002436")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6392,12 +6216,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/0a4d6c28-2445-45bd-bf45-7e190c8ae794")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "6" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6601,7 +6419,7 @@
 			(uuid "36379b5e-e6ee-4d0b-83f9-cb6fedfac604")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/DFN-6_L1.6-W1.0-P0.50-BL.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/DFN-6_L1.6-W1.0-P0.50-BL.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6680,12 +6498,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/205bc4ec-e97f-4e02-aa40-a71664b8ed95")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6839,12 +6651,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/3cfc15e9-5205-4727-abeb-6be38ca13df4")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6998,12 +6804,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/230a6c14-be3f-4280-91a5-b47373b77dc4")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7180,12 +6980,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/4c135d10-0be8-4b62-be06-107b2aded7b0")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7323,7 +7117,7 @@
 			(uuid "658c6b0c-02fd-4dbe-b65f-3affe1ad2e7e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/SOD-523_L1.2-W0.8-LS1.6-BI.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/SOD-523_L1.2-W0.8-LS1.6-BI.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7402,12 +7196,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/5861d581-f368-47b3-bc24-1c680599dd8c")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7610,12 +7398,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/64a37de2-cb44-4e47-982f-431f78a2a1a0")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "4" "3")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7920,12 +7702,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/df63c396-ef9a-459b-b283-4920259ca2aa")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8079,12 +7855,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/76844742-0ce0-4178-94ab-3cb765a87295")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8238,12 +8008,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/ce07a706-fe1c-4483-87ad-47e9b699e367")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8397,12 +8161,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/546bcf06-2aaf-4847-bb38-89114581cc14")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8556,12 +8314,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/fa3edb78-42ae-4cef-8311-9d4729bfaf60")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8738,12 +8490,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/9f136fed-b622-4446-aa2e-9e508b01073f")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8927,7 +8673,7 @@
 			(uuid "a5e1eec6-5e85-437e-b6de-4218fe02a25f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/L0603_L1.6-W0.8-H0.5_BEAD.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9006,12 +8752,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/b375ff87-a4e5-4e4f-8737-ffbd262e2ec1")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9165,12 +8905,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/43da8a9b-b03e-4d25-9319-66b825df2302")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9320,12 +9054,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/e278f8c1-dfb0-4b0b-9a59-c1ef184da58f")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9481,12 +9209,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/17c14ca3-dc59-47c5-bf67-2351078ca1bc")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9640,12 +9362,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/88501f01-a70a-4a4b-8cbf-7a0f2d158305")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9799,12 +9515,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/6a348618-cfec-414d-b6b1-9bd8c9698a6f")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9954,12 +9664,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/3a75c340-f424-4493-8576-0cd2bfa0e1e9")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10162,12 +9866,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/f664b360-90f1-41d0-a09e-122dbe94ff82")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "9" "8" "7" "6" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10427,12 +10125,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/5272aff7-89ba-40e4-8bb1-0343dff583a8")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(zone_connect 1)
 		(attr exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -10712,12 +10404,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/ba60be8c-7af8-4c8c-bc83-425ef1203eea")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10871,12 +10557,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/51229f9e-4a22-4a56-af59-5403d0a7feb5")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11030,12 +10710,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/fa537cbf-7775-4270-94a6-e90bdc2e9849")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11185,12 +10859,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/74dab9f4-8b22-49bd-b8ca-eef230a32ce8")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11369,12 +11037,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/5163085b-32d7-4e90-a352-4af5afaf1f1a")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11512,7 +11174,7 @@
 			(uuid "3f9390bb-192c-4372-b829-f4183831845d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/SOD-523_L1.2-W0.8-LS1.6-BI.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/SOD-523_L1.2-W0.8-LS1.6-BI.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11591,12 +11253,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/01d0b488-2fad-42a2-aacb-e8d3ebf8ac5d")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11750,12 +11406,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/560f7354-131b-46b6-a5fa-4b48e05bed8e")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11909,12 +11559,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/dc0998c7-8957-41a3-a0c6-65b99374a8e6")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12068,12 +11712,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/ac1ca6f5-682c-4422-8d69-de17d2cd7962")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12227,12 +11865,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/70eac6a5-01a3-401c-ac83-1169c30998cf")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -12381,12 +12013,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/745c5f80-80e1-4090-9405-87f14a26876d")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12651,12 +12277,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/f58ea11f-3e71-4cef-818d-3c3ae43a9757")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12833,12 +12453,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/a4490158-6173-4232-9cfa-7ef9805fe19f")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "2" "1")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13072,7 +12686,7 @@
 			(uuid "3506f7c5-9644-4e0d-8009-dfca051ffbf8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/SOD-123FL_L2.7-W1.8-LS3.8-BI.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/SOD-123FL_L2.7-W1.8-LS3.8-BI.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13150,12 +12764,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/ef07c785-0dbb-4464-a372-12586753e9d9")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13420,12 +13028,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/dc82fb98-c751-4a37-8fd1-0ea127406b1d")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -13624,12 +13226,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/3b14b0e1-9289-468a-98c3-39abfc20596b")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "14" "13" "12" "11" "10" "9" "8")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14002,12 +13598,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/f23e3abe-bf73-4a42-a6fb-777766dcf4aa")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14174,32 +13764,11 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/aaff26e2-d486-42c7-b19f-7e2cde0d0ee6")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "26" "51" "52" "60" "56" "57" "59" "58" "55" "21" "22" "24" "25"
-					"46" "53" "44" "54" "1" "11" "45" "38" "30" "20" "47" "61" "49" "48"
-					"50" "6" "39" "23" "2" "3" "4" "5" "7" "8" "9" "10" "12" "13" "14" "15"
-					"16" "17" "18" "19" "27" "28" "29" "31" "32" "33" "34" "35" "36" "37"
-					"40" "41" "42" "43"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.61 -3.61)
-			(end -3.16 -3.61)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "de0fa541-301d-47cd-a3c0-6b72cb6b5efd")
-		)
-		(fp_line
 			(start -3.61 -3.16)
-			(end -3.61 -3.61)
+			(end -3.61 -3.37)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -14216,6 +13785,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "395a8003-5633-441d-a4f8-c7265254ef11")
+		)
+		(fp_line
+			(start -3.313241 -3.61)
+			(end -3.16 -3.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "de0fa541-301d-47cd-a3c0-6b72cb6b5efd")
 		)
 		(fp_line
 			(start -3.16 3.61)
@@ -14269,7 +13848,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -4.11 -2.8) (xy -4.44 -2.56) (xy -4.44 -3.04)
+				(xy -3.61 -3.61) (xy -3.85 -3.94) (xy -3.37 -3.94)
 			)
 			(stroke
 				(width 0.12)
@@ -15256,12 +14835,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/dae68906-db21-4f4a-855f-5fdc45c721a2")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -15436,12 +15009,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/2d271f11-df14-4cc6-a121-e599689e7cff")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15681,12 +15248,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/4db78b41-22d7-40f4-a5ee-d0e9b24df7e0")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "4" "1" "3" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15938,12 +15499,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/3d77d0fb-395b-4a2e-822c-d55fb5b55dea")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16097,12 +15652,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/0f95305a-d998-44a1-ba7b-b601bde98d64")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16256,12 +15805,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/18beaa0a-4ace-4c78-92d7-a5e0c4e5c5b9")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16415,12 +15958,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/9405b9aa-4c52-4709-932a-80aad590a165")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16598,12 +16135,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/231fa964-619f-4d99-91e1-bad2e63c6520")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16707,7 +16238,7 @@
 			(uuid "85ecb8d3-0862-4a22-b9d6-d511317b65ca")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/FC-135R_L3.2-W1.5.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/FC-135R_L3.2-W1.5.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16809,12 +16340,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/94a35f41-eb18-4f37-9b52-037e567443af")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "5" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17166,12 +16691,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/99ecb829-bd8e-44e9-8611-6d71262af129")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "9" "8" "7" "6" "5")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17488,14 +17007,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/5676dbf3-c466-48c6-8ac7-63c623478948")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "21" "20" "19" "18" "17"
-					"16" "15" "14" "13" "12" "11"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17931,12 +17442,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/0d40d051-2d97-4416-8b6d-f8bdbb12beae")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18090,12 +17595,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/d7e4c625-c8ba-4878-9db5-835367846f4b")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18249,12 +17748,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/4563944e-967e-4b5f-946b-a84a0bc7fe75")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -18404,12 +17897,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/44ceca5f-dac1-4b67-ab3c-22663555bacd")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18563,12 +18050,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/aa612a27-1028-4f76-a354-1a96023c6744")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18722,12 +18203,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/7ef12789-cdc1-4618-8d01-02c720c12d3b")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18881,12 +18356,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/733b2b12-1adb-4a1c-9b5d-87031be82477")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -19085,12 +18554,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/66bc64a5-b9dd-49f1-83db-a8c142ef9cf2")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "3" "4" "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19504,12 +18967,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/c2c824e4-7b99-4dbf-a1f4-a1b907672241")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "6" "5" "4")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19750,12 +19207,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/03385e30-2090-40ca-b775-948cd895f5fe")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19909,12 +19360,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/60d6bc7b-8ad2-4935-8820-13144d8a651e")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20068,12 +19513,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/7d00ed8c-c3bd-4a42-9686-626fcc544cd2")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20227,12 +19666,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/39315402-da6e-4d10-9020-5980cac2cd7d")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20386,12 +19819,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/6aefdd20-4e71-4575-a7d6-111417bef625")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20545,12 +19972,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/50a98e98-0111-48a7-b40d-0649d051e7f8")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20704,12 +20125,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/a0b3039f-4074-4f75-b61a-cf8bf2f70627")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20865,12 +20280,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/f9044a89-9047-417d-8e0b-bf97068345a4")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21020,12 +20429,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/13976524-de3f-45f4-b2e1-13781b17b808")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21179,12 +20582,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/45778d36-8ee4-4fa7-8e6d-189c8e883ed7")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21338,12 +20735,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/011017ef-8f00-464d-bd93-f76d6bf62b5d")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21497,12 +20888,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/3d7a836e-b103-4ad5-a242-7244c789d139")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21656,12 +21041,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/313dab90-c13c-4105-bafa-2cd59bd8312a")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21815,12 +21194,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/4f320db7-d615-4479-9264-c77c73fe1ca9")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21970,12 +21343,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/2ea04a5e-368a-42e6-beb0-fbc80dc8ac75")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22129,12 +21496,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/6ba7b2f0-e305-44e2-abe2-09a6ae974147")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22288,12 +21649,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/0007892c-da5a-4047-aa1a-82b22937ba3d")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -22443,12 +21798,6 @@
 		(path "/f2e0dabc-3ca5-44ac-8736-edce5a5b039b/8658bcdf-13c0-4f7e-90ab-8f646461ffce")
 		(sheetname "/Sensors/")
 		(sheetfile "sensors.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22602,12 +21951,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/1302a128-b331-448c-96b0-81f1728f88c5")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22785,12 +22128,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/791db927-ab79-4721-93d0-e3763a2e5857")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23078,12 +22415,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/bf4e115c-ad38-4f85-9b24-966e28de9c1a")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23209,7 +22540,7 @@
 			(uuid "22462ff1-283e-40d5-8796-5fe7acf3759e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EasyEDA.3dshapes/IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T.step"
+		(model "${KICAD_3RD_PARTY}/EasyEDA.3dshapes/IND-SMD_L2.0-W1.6_AOTA-B201610S3R3-101-T.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23288,12 +22619,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/4b5c5f97-dee0-4b9a-9cf0-5c008c940846")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23447,12 +22772,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/8c13c0c0-863e-45b2-a3e2-863c9c3fa848")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23602,12 +22921,6 @@
 		(path "/d896e6e4-ecbe-49c5-b5b7-c8e9695f9837")
 		(sheetname "/")
 		(sheetfile "dumb-watch.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -23717,12 +23030,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/d2dad8db-4829-485b-986e-e6357abefbcc")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -23832,12 +23139,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/0a792339-d5c4-4c8d-abf0-bac2d3c2798a")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -23956,12 +23257,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/b1456c23-0ff0-45f7-8b60-da12b7e5c216")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24388,12 +23683,6 @@
 		(path "/68daf982-b509-4cfc-ae1e-71033f1837bb")
 		(sheetname "/")
 		(sheetfile "dumb-watch.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -24531,12 +23820,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/6489b950-fd3c-4d21-ba8f-e1e8016b0632")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "5" "3" "4" "2" "6")
-			)
-		)
 		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24792,12 +24075,6 @@
 		(path "/aa9c0bc2-9fd8-495d-81ef-6405a33fec2f")
 		(sheetname "/")
 		(sheetfile "dumb-watch.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -24907,12 +24184,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/7c045343-967b-4ab9-9e06-c5e679fcc3ed")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -25084,12 +24355,6 @@
 		(path "/4d8f6cba-1c0d-40d9-bf8e-ca7de8519041/94a6aacb-3f0e-43a6-90a9-b201c7c0d1eb")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "8" "CD" "13" "10" "12" "11")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25946,12 +25211,6 @@
 		(path "/cb5edf23-4085-4ffd-92f1-15d66d4d1018/5d9eb1b5-94e7-4c5f-aa8f-5da0b4db0a08")
 		(sheetname "/Audio/")
 		(sheetfile "audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -26061,12 +25320,6 @@
 		(path "/b79d16a4-8d1d-47fd-a044-1524797b470d")
 		(sheetname "/")
 		(sheetfile "dumb-watch.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -26176,12 +25429,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/70649fb1-5bc7-42aa-9e7a-8e8377adc922")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -26291,12 +25538,6 @@
 		(path "/29a2119f-a37b-4f35-af38-69cfe2a64f32/34a12b91-8e32-48bb-a5e8-c6219151d813")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -26469,14 +25710,6 @@
 		(path "/c3fa7e56-48b8-4b9e-b31f-12314e47be3e/1b7e186a-eabc-46eb-a5d4-7dd9e48d5001")
 		(sheetname "/HMI/")
 		(sheetfile "hmi.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12" "13" "14" "15"
-					"16" "18" "17"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28398,42 +27631,42 @@
 			)
 			(polygon
 				(pts
-					(xy 136.713911 97.629594) (xy 136.520588 97.436272) (xy 136.457293 97.382633) (xy 136.401643 97.352658)
-					(xy 136.351503 97.341032) (xy 136.304503 97.344876) (xy 136.258336 97.364133) (xy 136.211175 97.401569)
-					(xy 136.174859 97.450473) (xy 136.156781 97.50552) (xy 136.156503 97.569579) (xy 136.097954 97.554822)
-					(xy 136.04453 97.557784) (xy 135.993564 97.577778) (xy 135.942995 97.617289) (xy 135.902784 97.669219)
-					(xy 135.881597 97.723885) (xy 135.877691 97.783411) (xy 135.885846 97.826901) (xy 135.901654 97.864906)
-					(xy 135.926319 97.90126) (xy 135.968955 97.948506) (xy 136.00042 97.979971) (xy 136.148947 97.831444)
-					(xy 136.120559 97.803056) (xy 136.100572 97.780375) (xy 136.092818 97.766572) (xy 136.092044 97.753917)
-					(xy 136.099024 97.742339) (xy 136.111376 97.736376) (xy 136.128485 97.740668) (xy 136.1551 97.761606)
-					(xy 136.186942 97.793449) (xy 136.330936 97.649456) (xy 136.308489 97.619275) (xy 136.304988 97.597259)
-					(xy 136.315284 97.578646) (xy 136.332397 97.56891) (xy 136.351911 97.57158) (xy 136.377836 97.590574)
-					(xy 136.405091 97.617829) (xy 136.021684 98.001236) (xy 136.181977 98.161528)
+					(xy 136.713885 97.62962) (xy 136.520562 97.436298) (xy 136.457267 97.382659) (xy 136.401617 97.352684)
+					(xy 136.351477 97.341058) (xy 136.304477 97.344902) (xy 136.25831 97.364159) (xy 136.211149 97.401595)
+					(xy 136.174833 97.450499) (xy 136.156755 97.505545) (xy 136.156477 97.569605) (xy 136.097928 97.554848)
+					(xy 136.044504 97.55781) (xy 135.993538 97.577804) (xy 135.942969 97.617315) (xy 135.902758 97.669245)
+					(xy 135.881572 97.723911) (xy 135.877665 97.783436) (xy 135.88582 97.826927) (xy 135.901628 97.864932)
+					(xy 135.926293 97.901286) (xy 135.968929 97.948532) (xy 136.000394 97.979997) (xy 136.148921 97.83147)
+					(xy 136.120533 97.803082) (xy 136.100546 97.780401) (xy 136.092792 97.766598) (xy 136.092019 97.753943)
+					(xy 136.098998 97.742365) (xy 136.11135 97.736402) (xy 136.128459 97.740694) (xy 136.155074 97.761632)
+					(xy 136.186916 97.793475) (xy 136.33091 97.649482) (xy 136.308463 97.619301) (xy 136.304963 97.597285)
+					(xy 136.315258 97.578672) (xy 136.332371 97.568936) (xy 136.351885 97.571605) (xy 136.37781 97.5906)
+					(xy 136.405065 97.617855) (xy 136.021659 98.001262) (xy 136.181951 98.161554)
 				)
 			)
 			(polygon
 				(pts
-					(xy 135.888431 96.804115) (xy 135.542804 97.149742) (xy 135.501533 97.198397) (xy 135.473499 97.247441)
-					(xy 135.4571 97.297572) (xy 135.451593 97.349757) (xy 135.456956 97.401956) (xy 135.473164 97.451955)
-					(xy 135.500918 97.500724) (xy 135.541778 97.548962) (xy 135.590071 97.589857) (xy 135.637375 97.616416)
-					(xy 135.684511 97.630705) (xy 135.732564 97.63375) (xy 135.796106 97.621042) (xy 135.86207 97.587791)
-					(xy 135.932471 97.529371) (xy 136.273079 97.188763) (xy 136.112841 97.028524) (xy 135.77261 97.368755)
-					(xy 135.740191 97.392335) (xy 135.715422 97.395465) (xy 135.693328 97.382733) (xy 135.681235 97.361428)
-					(xy 135.684617 97.337054) (xy 135.708439 97.304584) (xy 136.04867 96.964353)
+					(xy 135.888405 96.804141) (xy 135.542778 97.149768) (xy 135.501507 97.198423) (xy 135.473473 97.247467)
+					(xy 135.457074 97.297598) (xy 135.451568 97.349783) (xy 135.45693 97.401982) (xy 135.473138 97.451981)
+					(xy 135.500892 97.500749) (xy 135.541752 97.548988) (xy 135.590045 97.589883) (xy 135.637349 97.616442)
+					(xy 135.684485 97.630731) (xy 135.732538 97.633776) (xy 135.79608 97.621068) (xy 135.862044 97.587817)
+					(xy 135.932445 97.529397) (xy 136.273053 97.188789) (xy 136.112815 97.02855) (xy 135.772584 97.368781)
+					(xy 135.740165 97.392361) (xy 135.715396 97.395491) (xy 135.693302 97.382759) (xy 135.681209 97.361454)
+					(xy 135.684591 97.33708) (xy 135.708413 97.30461) (xy 136.048644 96.964379)
 				)
 			)
 			(polygon
 				(pts
-					(xy 135.546852 96.458649) (xy 135.389851 96.61565) (xy 135.424392 96.63713) (xy 135.437071 96.656049)
-					(xy 135.441123 96.679011) (xy 135.436444 96.702044) (xy 135.422989 96.721648) (xy 135.404127 96.734687)
-					(xy 135.370044 96.747176) (xy 135.337284 96.755973) (xy 135.279852 96.776025) (xy 135.232999 96.801738)
-					(xy 135.195125 96.832827) (xy 135.152026 96.888358) (xy 135.127035 96.94971) (xy 135.119189 97.01908)
-					(xy 135.128861 97.088356) (xy 135.155469 97.150465) (xy 135.200199 97.207383) (xy 135.242486 97.240564)
-					(xy 135.295565 97.265293) (xy 135.451647 97.10921) (xy 135.414946 97.097519) (xy 135.394223 97.083628)
-					(xy 135.378712 97.062284) (xy 135.372527 97.039373) (xy 135.375412 97.016691) (xy 135.387638 96.997923)
-					(xy 135.405247 96.98777) (xy 135.459095 96.970074) (xy 135.521618 96.947635) (xy 135.574369 96.91797)
-					(xy 135.618686 96.881185) (xy 135.660603 96.827287) (xy 135.685636 96.76699) (xy 135.694515 96.698171)
-					(xy 135.686464 96.629244) (xy 135.662088 96.569162) (xy 135.620737 96.515696) (xy 135.586103 96.485235)
+					(xy 135.546826 96.458675) (xy 135.389825 96.615676) (xy 135.424366 96.637156) (xy 135.437045 96.656075)
+					(xy 135.441097 96.679037) (xy 135.436419 96.70207) (xy 135.422963 96.721674) (xy 135.404101 96.734713)
+					(xy 135.370018 96.747202) (xy 135.337258 96.755999) (xy 135.279827 96.77605) (xy 135.232973 96.801764)
+					(xy 135.1951 96.832853) (xy 135.152 96.888384) (xy 135.127009 96.949736) (xy 135.119163 97.019105)
+					(xy 135.128835 97.088382) (xy 135.155443 97.150491) (xy 135.200173 97.207409) (xy 135.24246 97.24059)
+					(xy 135.295539 97.265319) (xy 135.451622 97.109236) (xy 135.41492 97.097545) (xy 135.394197 97.083654)
+					(xy 135.378686 97.06231) (xy 135.372501 97.039398) (xy 135.375386 97.016717) (xy 135.387612 96.997949)
+					(xy 135.405221 96.987795) (xy 135.459069 96.9701) (xy 135.521592 96.947661) (xy 135.574343 96.917996)
+					(xy 135.61866 96.881211) (xy 135.660577 96.827313) (xy 135.685611 96.767016) (xy 135.694489 96.698197)
+					(xy 135.686438 96.62927) (xy 135.662062 96.569188) (xy 135.620711 96.515722) (xy 135.586077 96.485261)
 				)
 			)
 		)
@@ -28533,81 +27766,81 @@
 			)
 			(polygon
 				(pts
-					(xy 138.244704 114.471258) (xy 137.868205 114.847757) (xy 138.028498 115.008049) (xy 138.560432 114.476115)
-					(xy 138.354372 114.270056) (xy 138.281951 114.206437) (xy 138.212902 114.161983) (xy 138.146355 114.133851)
-					(xy 138.081227 114.120072) (xy 138.001386 114.120392) (xy 137.92747 114.138166) (xy 137.857499 114.173716)
-					(xy 137.790056 114.229146) (xy 137.735963 114.293545) (xy 137.699006 114.360117) (xy 137.677406 114.429859)
-					(xy 137.670565 114.50418) (xy 137.678603 114.578359) (xy 137.701251 114.648353) (xy 137.739201 114.715493)
-					(xy 137.794266 114.780725) (xy 137.844728 114.827194) (xy 138.001621 114.670301) (xy 137.974797 114.643478)
-					(xy 137.927253 114.584872) (xy 137.905091 114.533652) (xy 137.902333 114.486841) (xy 137.917402 114.441212)
-					(xy 137.953425 114.394026) (xy 137.997433 114.360739) (xy 138.040606 114.3471) (xy 138.085607 114.350462)
-					(xy 138.1356 114.372752) (xy 138.19354 114.420094)
+					(xy 138.244678 114.471284) (xy 137.868179 114.847783) (xy 138.028472 115.008075) (xy 138.560406 114.476141)
+					(xy 138.354346 114.270082) (xy 138.281925 114.206463) (xy 138.212876 114.162009) (xy 138.146329 114.133877)
+					(xy 138.081201 114.120098) (xy 138.00136 114.120418) (xy 137.927444 114.138192) (xy 137.857474 114.173742)
+					(xy 137.79003 114.229172) (xy 137.735937 114.293571) (xy 137.69898 114.360143) (xy 137.67738 114.429885)
+					(xy 137.670539 114.504206) (xy 137.678577 114.578385) (xy 137.701225 114.648379) (xy 137.739175 114.715519)
+					(xy 137.79424 114.780751) (xy 137.844702 114.82722) (xy 138.001595 114.670327) (xy 137.974771 114.643504)
+					(xy 137.927227 114.584898) (xy 137.905065 114.533678) (xy 137.902307 114.486867) (xy 137.917376 114.441238)
+					(xy 137.953399 114.394052) (xy 137.997407 114.360765) (xy 138.04058 114.347125) (xy 138.085581 114.350488)
+					(xy 138.135574 114.372778) (xy 138.193514 114.42012)
 				)
 			)
 			(polygon
 				(pts
-					(xy 137.665276 113.89183) (xy 137.288777 114.268329) (xy 137.44907 114.428621) (xy 137.981004 113.896688)
-					(xy 137.774944 113.690628) (xy 137.702523 113.627009) (xy 137.633474 113.582556) (xy 137.566927 113.554423)
-					(xy 137.501799 113.540644) (xy 137.421959 113.540964) (xy 137.348043 113.558738) (xy 137.278072 113.594289)
-					(xy 137.210628 113.649718) (xy 137.156535 113.714117) (xy 137.119578 113.780689) (xy 137.097978 113.850431)
-					(xy 137.091137 113.924752) (xy 137.099175 113.998932) (xy 137.121823 114.068925) (xy 137.159773 114.136065)
-					(xy 137.214838 114.201297) (xy 137.2653 114.247766) (xy 137.422193 114.090874) (xy 137.395369 114.06405)
-					(xy 137.347825 114.005444) (xy 137.325663 113.954224) (xy 137.322905 113.907413) (xy 137.337974 113.861784)
-					(xy 137.373997 113.814598) (xy 137.418005 113.781312) (xy 137.461178 113.767672) (xy 137.506179 113.771034)
-					(xy 137.556172 113.793324) (xy 137.614112 113.840666)
+					(xy 137.66525 113.891856) (xy 137.288752 114.268355) (xy 137.449044 114.428647) (xy 137.980978 113.896713)
+					(xy 137.774918 113.690654) (xy 137.702497 113.627035) (xy 137.633448 113.582582) (xy 137.566901 113.554449)
+					(xy 137.501773 113.54067) (xy 137.421933 113.54099) (xy 137.348017 113.558764) (xy 137.278046 113.594314)
+					(xy 137.210602 113.649744) (xy 137.156509 113.714143) (xy 137.119552 113.780715) (xy 137.097952 113.850457)
+					(xy 137.091111 113.924778) (xy 137.09915 113.998957) (xy 137.121797 114.068951) (xy 137.159747 114.136091)
+					(xy 137.214812 114.201323) (xy 137.265274 114.247792) (xy 137.422167 114.090899) (xy 137.395343 114.064076)
+					(xy 137.347799 114.00547) (xy 137.325637 113.95425) (xy 137.322879 113.907439) (xy 137.337948 113.86181)
+					(xy 137.373971 113.814624) (xy 137.417979 113.781337) (xy 137.461152 113.767698) (xy 137.506153 113.77106)
+					(xy 137.556146 113.79335) (xy 137.614086 113.840692)
 				)
 			)
 			(polygon
 				(pts
-					(xy 136.736821 113.797328) (xy 136.765479 113.768669) (xy 136.808357 113.795176) (xy 136.855772 113.803372)
-					(xy 136.902642 113.793557) (xy 136.943852 113.764945) (xy 136.966141 113.736594) (xy 136.979253 113.705887)
-					(xy 136.983844 113.671846) (xy 136.979659 113.637756) (xy 136.966861 113.607136) (xy 136.944823 113.578963)
-					(xy 136.917435 113.557707) (xy 136.887373 113.545525) (xy 136.853559 113.541885) (xy 136.819783 113.546879)
-					(xy 136.789057 113.560329) (xy 136.76046 113.582957) (xy 136.72767 113.628421) (xy 136.712264 113.681669)
-					(xy 136.714793 113.738239)
+					(xy 136.736795 113.797354) (xy 136.765453 113.768695) (xy 136.808331 113.795202) (xy 136.855746 113.803398)
+					(xy 136.902616 113.793583) (xy 136.943826 113.764971) (xy 136.966115 113.73662) (xy 136.979227 113.705913)
+					(xy 136.983818 113.671872) (xy 136.979633 113.637782) (xy 136.966836 113.607162) (xy 136.944797 113.578989)
+					(xy 136.917409 113.557733) (xy 136.887347 113.545551) (xy 136.853533 113.541911) (xy 136.819757 113.546905)
+					(xy 136.789031 113.560355) (xy 136.760434 113.582983) (xy 136.727644 113.628446) (xy 136.712238 113.681695)
+					(xy 136.714767 113.738265)
 				)
 			)
 			(polygon
 				(pts
-					(xy 136.054147 113.033698) (xy 136.20208 113.181632) (xy 136.410677 112.973035) (xy 136.433384 112.953245)
-					(xy 136.446999 112.946104) (xy 136.459464 112.946128) (xy 136.472203 112.954362) (xy 136.480098 112.969575)
-					(xy 136.47611 112.989026) (xy 136.454339 113.017453) (xy 136.24612 113.225672) (xy 136.394 113.373551)
-					(xy 136.602596 113.164955) (xy 136.62534 113.145224) (xy 136.63908 113.138185) (xy 136.65173 113.138384)
-					(xy 136.664554 113.146713) (xy 136.672248 113.161666) (xy 136.668177 113.180978) (xy 136.646312 113.209426)
-					(xy 136.438094 113.417645) (xy 136.585973 113.565524) (xy 136.823821 113.327676) (xy 136.861342 113.280129)
-					(xy 136.883946 113.228322) (xy 136.892634 113.170676) (xy 136.886809 113.112836) (xy 136.86681 113.062302)
-					(xy 136.832025 113.017129) (xy 136.785187 112.982218) (xy 136.729197 112.962281) (xy 136.6611 112.957708)
-					(xy 136.653743 112.88539) (xy 136.634019 112.830307) (xy 136.603351 112.788456) (xy 136.551043 112.748473)
-					(xy 136.494844 112.727781) (xy 136.432373 112.724987) (xy 136.384159 112.736547) (xy 136.332509 112.764213)
-					(xy 136.275804 112.812041)
+					(xy 136.054121 113.033724) (xy 136.202054 113.181658) (xy 136.410651 112.973061) (xy 136.433358 112.953271)
+					(xy 136.446973 112.94613) (xy 136.459438 112.946154) (xy 136.472177 112.954388) (xy 136.480072 112.969601)
+					(xy 136.476084 112.989052) (xy 136.454313 113.017479) (xy 136.246094 113.225698) (xy 136.393974 113.373577)
+					(xy 136.60257 113.164981) (xy 136.625314 113.14525) (xy 136.639054 113.138211) (xy 136.651704 113.13841)
+					(xy 136.664528 113.146739) (xy 136.672222 113.161692) (xy 136.668151 113.181004) (xy 136.646286 113.209452)
+					(xy 136.438068 113.417671) (xy 136.585947 113.56555) (xy 136.823795 113.327702) (xy 136.861316 113.280155)
+					(xy 136.88392 113.228348) (xy 136.892608 113.170702) (xy 136.886784 113.112862) (xy 136.866784 113.062328)
+					(xy 136.831999 113.017155) (xy 136.785161 112.982244) (xy 136.729171 112.962306) (xy 136.661074 112.957734)
+					(xy 136.653717 112.885416) (xy 136.633994 112.830333) (xy 136.603326 112.788482) (xy 136.551017 112.748499)
+					(xy 136.494818 112.727807) (xy 136.432347 112.725013) (xy 136.384133 112.736573) (xy 136.332483 112.764239)
+					(xy 136.275778 112.812067)
 				)
 			)
 			(polygon
 				(pts
-					(xy 136.211849 112.417678) (xy 135.824988 112.804539) (xy 135.972867 112.952419) (xy 136.359728 112.565558)
+					(xy 136.211823 112.417704) (xy 135.824962 112.804565) (xy 135.972842 112.952445) (xy 136.359702 112.565584)
 				)
 			)
 			(polygon
 				(pts
-					(xy 136.458063 112.318481) (xy 136.424852 112.295805) (xy 136.384933 112.287663) (xy 136.345159 112.294342)
-					(xy 136.312936 112.315728) (xy 136.289901 112.349373) (xy 136.28309 112.387239) (xy 136.291685 112.425156)
-					(xy 136.316444 112.460099) (xy 136.351444 112.484914) (xy 136.389412 112.493561) (xy 136.427232 112.486712)
-					(xy 136.460869 112.463661) (xy 136.482255 112.431439) (xy 136.488934 112.391665) (xy 136.480783 112.35174)
+					(xy 136.458037 112.318506) (xy 136.424827 112.29583) (xy 136.384907 112.287689) (xy 136.345133 112.294368)
+					(xy 136.31291 112.315754) (xy 136.289875 112.349399) (xy 136.283064 112.387265) (xy 136.291659 112.425182)
+					(xy 136.316418 112.460125) (xy 136.351418 112.484939) (xy 136.389386 112.493587) (xy 136.427206 112.486738)
+					(xy 136.460843 112.463687) (xy 136.482229 112.431465) (xy 136.488908 112.391691) (xy 136.480757 112.351766)
 				)
 			)
 			(polygon
 				(pts
-					(xy 135.687039 112.306715) (xy 135.546122 112.154896) (xy 135.501995 112.219297) (xy 135.477254 112.285876)
-					(xy 135.470294 112.356476) (xy 135.480887 112.426551) (xy 135.508448 112.489617) (xy 135.554218 112.547586)
-					(xy 135.599783 112.585505) (xy 135.648422 112.61188) (xy 135.700933 112.627634) (xy 135.758442 112.632859)
-					(xy 135.815902 112.627184) (xy 135.868525 112.611033) (xy 135.917405 112.584275) (xy 135.963315 112.545966)
-					(xy 135.999335 112.502397) (xy 136.024445 112.45517) (xy 136.039395 112.403439) (xy 136.044109 112.346006)
-					(xy 136.034048 112.270757) (xy 136.006167 112.204386) (xy 135.959537 112.144641) (xy 135.907421 112.102959)
-					(xy 135.849592 112.07585) (xy 135.78451 112.062552) (xy 135.718136 112.06404) (xy 135.655326 112.08069)
-					(xy 135.59448 112.113231) (xy 135.738203 112.267964) (xy 135.77766 112.271473) (xy 135.809067 112.291225)
-					(xy 135.827354 112.31721) (xy 135.833462 112.34552) (xy 135.828183 112.373663) (xy 135.811118 112.398519)
-					(xy 135.785719 112.415725) (xy 135.756014 112.421025) (xy 135.72623 112.414563) (xy 135.699668 112.395982)
-					(xy 135.682639 112.370683) (xy 135.678186 112.341885)
+					(xy 135.687013 112.306741) (xy 135.546096 112.154922) (xy 135.501969 112.219323) (xy 135.477228 112.285901)
+					(xy 135.470268 112.356502) (xy 135.480861 112.426577) (xy 135.508422 112.489642) (xy 135.554192 112.547611)
+					(xy 135.599757 112.585531) (xy 135.648396 112.611906) (xy 135.700907 112.62766) (xy 135.758417 112.632885)
+					(xy 135.815876 112.62721) (xy 135.868499 112.611059) (xy 135.917379 112.584301) (xy 135.963289 112.545992)
+					(xy 135.999309 112.502423) (xy 136.024419 112.455196) (xy 136.039369 112.403464) (xy 136.044083 112.346031)
+					(xy 136.034022 112.270782) (xy 136.006141 112.204412) (xy 135.959511 112.144667) (xy 135.907395 112.102985)
+					(xy 135.849566 112.075876) (xy 135.784484 112.062578) (xy 135.71811 112.064066) (xy 135.6553 112.080716)
+					(xy 135.594454 112.113256) (xy 135.738178 112.26799) (xy 135.777635 112.271499) (xy 135.809041 112.291251)
+					(xy 135.827328 112.317236) (xy 135.833436 112.345546) (xy 135.828157 112.373689) (xy 135.811092 112.398545)
+					(xy 135.785694 112.415751) (xy 135.755988 112.421051) (xy 135.726204 112.414589) (xy 135.699643 112.396008)
+					(xy 135.682613 112.370709) (xy 135.67816 112.341911)
 				)
 			)
 		)
@@ -28822,35 +28055,35 @@
 			)
 			(polygon
 				(pts
-					(xy 159.904497 105.42018) (xy 159.711174 105.226858) (xy 159.647879 105.173218) (xy 159.592229 105.143243)
-					(xy 159.542089 105.131618) (xy 159.495089 105.135462) (xy 159.448921 105.154719) (xy 159.401761 105.192155)
-					(xy 159.365444 105.241059) (xy 159.347366 105.296105) (xy 159.347089 105.360165) (xy 159.28854 105.345408)
-					(xy 159.235116 105.34837) (xy 159.18415 105.368364) (xy 159.133581 105.407875) (xy 159.09337 105.459805)
-					(xy 159.072183 105.514471) (xy 159.068277 105.573996) (xy 159.076432 105.617487) (xy 159.09224 105.655492)
-					(xy 159.116905 105.691845) (xy 159.159541 105.739092) (xy 159.191006 105.770557) (xy 159.339533 105.62203)
-					(xy 159.311144 105.593642) (xy 159.291158 105.570961) (xy 159.283403 105.557158) (xy 159.28263 105.544503)
-					(xy 159.28961 105.532925) (xy 159.301962 105.526961) (xy 159.319071 105.531253) (xy 159.345685 105.552192)
-					(xy 159.377528 105.584035) (xy 159.521522 105.440041) (xy 159.499075 105.409861) (xy 159.495574 105.387845)
-					(xy 159.50587 105.369232) (xy 159.522983 105.359495) (xy 159.542497 105.362165) (xy 159.568422 105.38116)
-					(xy 159.595677 105.408415) (xy 159.21227 105.791822) (xy 159.372563 105.952114)
+					(xy 159.904471 105.420206) (xy 159.711148 105.226884) (xy 159.647853 105.173244) (xy 159.592203 105.143269)
+					(xy 159.542063 105.131643) (xy 159.495063 105.135488) (xy 159.448895 105.154744) (xy 159.401735 105.192181)
+					(xy 159.365419 105.241085) (xy 159.34734 105.296131) (xy 159.347063 105.360191) (xy 159.288514 105.345433)
+					(xy 159.23509 105.348396) (xy 159.184124 105.36839) (xy 159.133555 105.407901) (xy 159.093344 105.45983)
+					(xy 159.072157 105.514497) (xy 159.068251 105.574022) (xy 159.076406 105.617513) (xy 159.092214 105.655518)
+					(xy 159.116879 105.691871) (xy 159.159515 105.739118) (xy 159.19098 105.770583) (xy 159.339507 105.622056)
+					(xy 159.311118 105.593668) (xy 159.291132 105.570986) (xy 159.283378 105.557183) (xy 159.282604 105.544529)
+					(xy 159.289584 105.532951) (xy 159.301936 105.526987) (xy 159.319045 105.531279) (xy 159.34566 105.552218)
+					(xy 159.377502 105.584061) (xy 159.521496 105.440067) (xy 159.499049 105.409887) (xy 159.495548 105.387871)
+					(xy 159.505844 105.369258) (xy 159.522957 105.359521) (xy 159.542471 105.362191) (xy 159.568396 105.381185)
+					(xy 159.595651 105.408441) (xy 159.212244 105.791847) (xy 159.372537 105.95214)
 				)
 			)
 			(polygon
 				(pts
-					(xy 158.992232 105.03985) (xy 158.850614 105.181469) (xy 158.895841 105.226696) (xy 158.771493 105.351044)
-					(xy 158.931731 105.511283) (xy 159.266888 105.176125) (xy 159.312035 105.123472) (xy 159.342332 105.072099)
-					(xy 159.359894 105.021244) (xy 159.365924 104.969904) (xy 159.360664 104.918428) (xy 159.343816 104.867744)
-					(xy 159.314258 104.816818) (xy 159.269911 104.76487) (xy 159.219496 104.721641) (xy 159.172052 104.694015)
-					(xy 159.126638 104.679337) (xy 159.082093 104.676034) (xy 159.022812 104.688296) (xy 158.957936 104.722054)
-					(xy 158.884939 104.783382) (xy 158.544385 105.123936) (xy 158.704623 105.284174) (xy 159.034761 104.954037)
-					(xy 159.064861 104.928223) (xy 159.083604 104.919118) (xy 159.101114 104.920023) (xy 159.119927 104.932664)
-					(xy 159.133163 104.956285) (xy 159.129069 104.983765) (xy 159.101631 105.020906) (xy 159.03746 105.085077)
+					(xy 158.992206 105.039876) (xy 158.850588 105.181494) (xy 158.895815 105.226722) (xy 158.771467 105.35107)
+					(xy 158.931705 105.511308) (xy 159.266863 105.176151) (xy 159.312009 105.123498) (xy 159.342306 105.072125)
+					(xy 159.359869 105.02127) (xy 159.365899 104.96993) (xy 159.360638 104.918454) (xy 159.34379 104.86777)
+					(xy 159.314232 104.816844) (xy 159.269885 104.764896) (xy 159.21947 104.721667) (xy 159.172026 104.694041)
+					(xy 159.126613 104.679363) (xy 159.082067 104.67606) (xy 159.022786 104.688322) (xy 158.95791 104.72208)
+					(xy 158.884913 104.783408) (xy 158.544359 105.123962) (xy 158.704597 105.2842) (xy 159.034735 104.954063)
+					(xy 159.064835 104.928249) (xy 159.083579 104.919144) (xy 159.101089 104.920049) (xy 159.119901 104.93269)
+					(xy 159.133137 104.956311) (xy 159.129044 104.983791) (xy 159.101605 105.020932) (xy 159.037434 105.085103)
 				)
 			)
 			(polygon
 				(pts
-					(xy 158.59652 104.423074) (xy 158.220022 104.799573) (xy 158.38026 104.959811) (xy 158.756759 104.583313)
-					(xy 158.876897 104.703451) (xy 159.032332 104.548016) (xy 158.632195 104.147878) (xy 158.47676 104.303314)
+					(xy 158.596494 104.4231) (xy 158.219996 104.799599) (xy 158.380234 104.959837) (xy 158.756733 104.583339)
+					(xy 158.876871 104.703477) (xy 159.032307 104.548042) (xy 158.632169 104.147904) (xy 158.476734 104.30334)
 				)
 			)
 		)
@@ -29116,19 +28349,6 @@
 					(xy 143.869578 117.392768) (xy 143.869578 119.7375) (xy 144.572692 119.7375) (xy 144.572692 117.392768)
 				)
 			)
-		)
-	)
-	(gr_text "mounting löcher?"
-		(at 101.75 93.5 0)
-		(layer "User.1")
-		(uuid "860bb86d-aacd-456b-91c5-c05f724c6cb2")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
 		)
 	)
 	(table
@@ -41445,7 +40665,7 @@
 				(xy 161.4954 84.491752) (xy 161.490584 84.629655) (xy 161.512765 84.765847) (xy 161.520002 84.785203)
 				(xy 161.561088 84.895094) (xy 161.605814 84.967369) (xy 161.6337 85.012432) (xy 161.905682 85.304096)
 				(xy 162.068803 85.479021) (xy 162.068807 85.479025) (xy 162.180793 85.559642) (xy 162.180794 85.559643)
-				(xy 162.306353 85.616863) (xy 162.306354 85.616864) (xy 162.31859 85.619745) (xy 162.440668 85.64849)
+				(xy 162.306353 85.616863) (xy 162.306354 85.616864) (xy 162.33798 85.62431) (xy 162.440668 85.64849)
 				(xy 162.578571 85.653306) (xy 162.714763 85.631125) (xy 162.844011 85.582801) (xy 162.961348 85.51019)
 				(xy 163.062264 85.416084) (xy 163.142882 85.304097) (xy 163.200104 85.178535) (xy 163.23173 85.044222)
 				(xy 163.23173 85.044211) (xy 163.231807 85.04364) (xy 163.231907 85.043465) (xy 163.232563 85.040684)
@@ -42565,93 +41785,91 @@
 				(xy 145.9505 86.215894) (xy 145.9505 86.084106) (xy 145.950499 86.084105) (xy 145.94332 86.057314)
 				(xy 145.916392 85.956814) (xy 145.8505 85.842686) (xy 145.757314 85.7495) (xy 145.64319 85.68361)
 				(xy 145.643181 85.683606) (xy 145.515894 85.6495) (xy 145.515892 85.6495) (xy 145.384108 85.6495)
-				(xy 145.26726 85.680809) (xy 145.262582 85.680193) (xy 145.258523 85.682593) (xy 145.235095 85.676574)
-				(xy 145.211108 85.673416) (xy 145.208236 85.669673) (xy 145.203668 85.6685) (xy 145.191357 85.647677)
-				(xy 145.176629 85.628482) (xy 145.177244 85.623804) (xy 145.174845 85.619745) (xy 145.179691 85.605223)
-				(xy 145.184022 85.57233) (xy 145.188938 85.56489) (xy 145.192075 85.560712) (xy 145.210626 85.542162)
-				(xy 145.21601 85.534105) (xy 148.1995 85.534105) (xy 148.1995 85.665894) (xy 148.233606 85.793181)
-				(xy 148.23361 85.79319) (xy 148.247828 85.817816) (xy 148.2995 85.907314) (xy 148.392686 86.0005)
-				(xy 148.506814 86.066392) (xy 148.634105 86.100499) (xy 148.634106 86.1005) (xy 148.634108 86.1005)
-				(xy 148.765894 86.1005) (xy 148.765894 86.100499) (xy 148.893186 86.066392) (xy 149.007314 86.0005)
-				(xy 149.1005 85.907314) (xy 149.166392 85.793186) (xy 149.200499 85.665894) (xy 149.2005 85.665894)
-				(xy 149.2005 85.534106) (xy 149.200499 85.534105) (xy 149.193376 85.507523) (xy 149.166392 85.406814)
-				(xy 149.1005 85.292686) (xy 149.007314 85.1995) (xy 148.89319 85.13361) (xy 148.893181 85.133606)
-				(xy 148.765894 85.0995) (xy 148.765892 85.0995) (xy 148.634108 85.0995) (xy 148.634106 85.0995)
-				(xy 148.506818 85.133606) (xy 148.506809 85.13361) (xy 148.392685 85.1995) (xy 148.2995 85.292685)
-				(xy 148.23361 85.406809) (xy 148.233606 85.406818) (xy 148.1995 85.534105) (xy 145.21601 85.534105)
-				(xy 145.303703 85.402863) (xy 145.367816 85.248082) (xy 145.4005 85.083767) (xy 145.4005 84.916233)
-				(xy 151.6995 84.916233) (xy 151.6995 85.083767) (xy 151.70756 85.124288) (xy 151.732182 85.248075)
-				(xy 151.732184 85.248082) (xy 151.796296 85.402862) (xy 151.873205 85.517964) (xy 151.889374 85.542162)
-				(xy 152.007838 85.660626) (xy 152.147137 85.753703) (xy 152.301918 85.817816) (xy 152.466233 85.8505)
-				(xy 152.466234 85.8505) (xy 152.633766 85.8505) (xy 152.633767 85.8505) (xy 152.798082 85.817816)
-				(xy 152.952863 85.753703) (xy 153.092162 85.660626) (xy 153.210626 85.542162) (xy 153.303703 85.402863)
-				(xy 153.367816 85.248082) (xy 153.4005 85.083767) (xy 153.4005 84.916233) (xy 153.367816 84.751918)
-				(xy 153.303703 84.597137) (xy 153.210626 84.457838) (xy 153.092162 84.339374) (xy 153.038711 84.303659)
-				(xy 152.952862 84.246296) (xy 152.798082 84.182184) (xy 152.798075 84.182182) (xy 152.674288 84.15756)
-				(xy 152.633767 84.1495) (xy 152.466233 84.1495) (xy 152.433728 84.155965) (xy 152.301924 84.182182)
-				(xy 152.301917 84.182184) (xy 152.147137 84.246296) (xy 152.007841 84.339371) (xy 151.889371 84.457841)
-				(xy 151.796296 84.597137) (xy 151.732184 84.751917) (xy 151.732182 84.751924) (xy 151.702229 84.902514)
-				(xy 151.6995 84.916233) (xy 145.4005 84.916233) (xy 145.367816 84.751918) (xy 145.303703 84.597137)
-				(xy 145.210626 84.457838) (xy 145.092162 84.339374) (xy 145.038711 84.303659) (xy 144.952862 84.246296)
-				(xy 144.798082 84.182184) (xy 144.798075 84.182182) (xy 144.674288 84.15756) (xy 144.633767 84.1495)
-				(xy 144.466233 84.1495) (xy 144.433728 84.155965) (xy 144.301924 84.182182) (xy 144.301917 84.182184)
-				(xy 144.147137 84.246296) (xy 144.007841 84.339371) (xy 143.889371 84.457841) (xy 143.796296 84.597137)
-				(xy 143.732184 84.751917) (xy 143.732182 84.751924) (xy 143.702229 84.902514) (xy 143.6995 84.916233)
-				(xy 136.71763 84.916233) (xy 136.718034 84.915778) (xy 136.723071 84.910139) (xy 136.733429 84.902514)
-				(xy 136.765395 84.862522) (xy 136.767804 84.85966) (xy 136.801792 84.82134) (xy 136.804103 84.816718)
-				(xy 136.81248 84.803618) (xy 137.167812 84.359091) (xy 137.178338 84.348368) (xy 137.183921 84.343733)
-				(xy 137.212313 84.303617) (xy 137.214885 84.300202) (xy 137.245561 84.261828) (xy 137.248472 84.255174)
-				(xy 137.255859 84.242098) (xy 137.53886 83.842277) (xy 137.548291 83.831384) (xy 137.555283 83.824745)
-				(xy 137.579702 83.784858) (xy 137.582408 83.780754) (xy 137.609421 83.742591) (xy 137.609424 83.742587)
-				(xy 137.61277 83.733538) (xy 137.619059 83.720576) (xy 137.839434 83.36063) (xy 137.847662 83.349635)
-				(xy 137.855921 83.340507) (xy 137.876045 83.301238) (xy 137.878787 83.296356) (xy 137.901813 83.258748)
-				(xy 137.901814 83.258744) (xy 137.901817 83.25874) (xy 137.90531 83.24693) (xy 137.910413 83.234176)
-				(xy 137.911702 83.231661) (xy 138.076907 82.909302) (xy 138.083823 82.898309) (xy 138.093044 82.886166)
-				(xy 138.108614 82.848027) (xy 138.111256 82.842275) (xy 138.130053 82.805602) (xy 138.13326 82.790683)
-				(xy 138.137091 82.778283) (xy 138.257395 82.483636) (xy 138.262905 82.472792) (xy 138.272576 82.457111)
-				(xy 138.283485 82.420654) (xy 138.285859 82.413924) (xy 138.300248 82.378685) (xy 138.302559 82.360415)
-				(xy 138.305079 82.348493) (xy 138.385641 82.079278) (xy 138.389722 82.068687) (xy 138.399036 82.049129)
-				(xy 138.405357 82.014896) (xy 138.407233 82.007124) (xy 138.417208 81.973795) (xy 138.417835 81.952136)
-				(xy 138.419035 81.940838) (xy 138.426485 81.9005) (xy 138.464919 81.692402) (xy 138.467569 81.682197)
-				(xy 138.475505 81.658673) (xy 138.477514 81.627079) (xy 138.478592 81.618366) (xy 138.484344 81.58723)
-				(xy 138.482379 81.562474) (xy 138.482297 81.551938) (xy 138.489796 81.434105) (xy 155.3995 81.434105)
-				(xy 155.3995 81.565894) (xy 155.433606 81.693181) (xy 155.433607 81.693184) (xy 155.433608 81.693186)
-				(xy 155.4995 81.807314) (xy 155.592686 81.9005) (xy 155.706814 81.966392) (xy 155.834105 82.000499)
-				(xy 155.834106 82.0005) (xy 155.834108 82.0005) (xy 155.965894 82.0005) (xy 155.965894 82.000499)
-				(xy 156.093186 81.966392) (xy 156.207314 81.9005) (xy 156.3005 81.807314) (xy 156.366392 81.693186)
-				(xy 156.400499 81.565894) (xy 156.4005 81.565894) (xy 156.4005 81.434106) (xy 156.400499 81.434105)
-				(xy 156.366393 81.306818) (xy 156.366392 81.306814) (xy 156.3005 81.192686) (xy 156.207314 81.0995)
-				(xy 156.09319 81.03361) (xy 156.093181 81.033606) (xy 155.965894 80.9995) (xy 155.965892 80.9995)
-				(xy 155.834108 80.9995) (xy 155.834106 80.9995) (xy 155.706818 81.033606) (xy 155.706809 81.03361)
-				(xy 155.592685 81.0995) (xy 155.4995 81.192685) (xy 155.43361 81.306809) (xy 155.433606 81.306818)
-				(xy 155.3995 81.434105) (xy 138.489796 81.434105) (xy 138.495861 81.338796) (xy 138.498231 81.324356)
-				(xy 138.5005 81.315892) (xy 138.5005 81.268261) (xy 138.500649 81.263562) (xy 138.503674 81.216028)
-				(xy 138.501949 81.20744) (xy 138.5005 81.192868) (xy 138.5005 76.651582) (xy 139.4995 76.651582)
-				(xy 139.4995 77.848417) (xy 139.53029 78.042823) (xy 139.530293 78.042836) (xy 139.591113 78.23002)
-				(xy 139.591115 78.230025) (xy 139.591116 78.230026) (xy 139.680476 78.405405) (xy 139.796172 78.564646)
-				(xy 139.935354 78.703828) (xy 140.094595 78.819524) (xy 140.269974 78.908884) (xy 140.269976 78.908884)
-				(xy 140.269979 78.908886) (xy 140.457163 78.969706) (xy 140.457169 78.969707) (xy 140.457174 78.969709)
-				(xy 140.58678 78.990236) (xy 140.651582 79.0005) (xy 140.651583 79.0005) (xy 159.348418 79.0005)
-				(xy 159.397019 78.992802) (xy 159.542826 78.969709) (xy 159.542833 78.969706) (xy 159.542836 78.969706)
-				(xy 159.73002 78.908886) (xy 159.73002 78.908885) (xy 159.730026 78.908884) (xy 159.905405 78.819524)
-				(xy 160.064646 78.703828) (xy 160.203828 78.564646) (xy 160.319524 78.405405) (xy 160.408884 78.230026)
-				(xy 160.469709 78.042826) (xy 160.5005 77.848417) (xy 160.5005 77.75) (xy 160.5005 77.684108) (xy 160.5005 76.684108)
-				(xy 160.5005 76.651583) (xy 160.469709 76.457174) (xy 160.469707 76.457169) (xy 160.469706 76.457163)
-				(xy 160.408886 76.269979) (xy 160.408884 76.269976) (xy 160.408884 76.269974) (xy 160.319524 76.094595)
-				(xy 160.203828 75.935354) (xy 160.064646 75.796172) (xy 160.064643 75.796169) (xy 160.064641 75.796168)
-				(xy 159.905404 75.680475) (xy 159.73002 75.591113) (xy 159.542836 75.530293) (xy 159.542823 75.53029)
-				(xy 159.348418 75.4995) (xy 159.348417 75.4995) (xy 159.315892 75.4995) (xy 140.815892 75.4995)
-				(xy 140.75 75.4995) (xy 140.651583 75.4995) (xy 140.651582 75.4995) (xy 140.457176 75.53029) (xy 140.457163 75.530293)
-				(xy 140.269979 75.591113) (xy 140.094595 75.680475) (xy 139.935358 75.796168) (xy 139.796168 75.935358)
-				(xy 139.680475 76.094595) (xy 139.591113 76.269979) (xy 139.530293 76.457163) (xy 139.53029 76.457176)
-				(xy 139.4995 76.651582) (xy 138.5005 76.651582) (xy 138.5005 75.815907) (xy 138.500501 75.815904)
-				(xy 138.5005 75.753647) (xy 138.500856 75.746396) (xy 138.506145 75.692686) (xy 138.514186 75.611033)
-				(xy 138.517013 75.596818) (xy 138.555438 75.470144) (xy 138.560984 75.456756) (xy 138.623386 75.340012)
-				(xy 138.631434 75.327968) (xy 138.715409 75.225647) (xy 138.725665 75.215392) (xy 138.821552 75.136703)
-				(xy 138.827984 75.131424) (xy 138.84004 75.123369) (xy 138.956779 75.060975) (xy 138.970174 75.055428)
-				(xy 139.096833 75.017011) (xy 139.111058 75.014182) (xy 139.246421 75.000855) (xy 139.253667 75.0005)
-				(xy 139.315928 75.000503) (xy 139.315932 75.000501) (xy 139.320835 75.000502) (xy 139.32088 75.0005)
-				(xy 149.934108 75.0005) (xy 160.67912 75.0005)
+				(xy 145.26726 85.680809) (xy 145.211108 85.673416) (xy 145.176629 85.628482) (xy 145.184022 85.57233)
+				(xy 145.188938 85.56489) (xy 145.192075 85.560712) (xy 145.210626 85.542162) (xy 145.21601 85.534105)
+				(xy 148.1995 85.534105) (xy 148.1995 85.665894) (xy 148.233606 85.793181) (xy 148.23361 85.79319)
+				(xy 148.247828 85.817816) (xy 148.2995 85.907314) (xy 148.392686 86.0005) (xy 148.506814 86.066392)
+				(xy 148.634105 86.100499) (xy 148.634106 86.1005) (xy 148.634108 86.1005) (xy 148.765894 86.1005)
+				(xy 148.765894 86.100499) (xy 148.893186 86.066392) (xy 149.007314 86.0005) (xy 149.1005 85.907314)
+				(xy 149.166392 85.793186) (xy 149.200499 85.665894) (xy 149.2005 85.665894) (xy 149.2005 85.534106)
+				(xy 149.200499 85.534105) (xy 149.193376 85.507523) (xy 149.166392 85.406814) (xy 149.1005 85.292686)
+				(xy 149.007314 85.1995) (xy 148.89319 85.13361) (xy 148.893181 85.133606) (xy 148.765894 85.0995)
+				(xy 148.765892 85.0995) (xy 148.634108 85.0995) (xy 148.634106 85.0995) (xy 148.506818 85.133606)
+				(xy 148.506809 85.13361) (xy 148.392685 85.1995) (xy 148.2995 85.292685) (xy 148.23361 85.406809)
+				(xy 148.233606 85.406818) (xy 148.1995 85.534105) (xy 145.21601 85.534105) (xy 145.303703 85.402863)
+				(xy 145.367816 85.248082) (xy 145.4005 85.083767) (xy 145.4005 84.916233) (xy 151.6995 84.916233)
+				(xy 151.6995 85.083767) (xy 151.70756 85.124288) (xy 151.732182 85.248075) (xy 151.732184 85.248082)
+				(xy 151.796296 85.402862) (xy 151.873205 85.517964) (xy 151.889374 85.542162) (xy 152.007838 85.660626)
+				(xy 152.147137 85.753703) (xy 152.301918 85.817816) (xy 152.466233 85.8505) (xy 152.466234 85.8505)
+				(xy 152.633766 85.8505) (xy 152.633767 85.8505) (xy 152.798082 85.817816) (xy 152.952863 85.753703)
+				(xy 153.092162 85.660626) (xy 153.210626 85.542162) (xy 153.303703 85.402863) (xy 153.367816 85.248082)
+				(xy 153.4005 85.083767) (xy 153.4005 84.916233) (xy 153.367816 84.751918) (xy 153.303703 84.597137)
+				(xy 153.210626 84.457838) (xy 153.092162 84.339374) (xy 153.038711 84.303659) (xy 152.952862 84.246296)
+				(xy 152.798082 84.182184) (xy 152.798075 84.182182) (xy 152.674288 84.15756) (xy 152.633767 84.1495)
+				(xy 152.466233 84.1495) (xy 152.433728 84.155965) (xy 152.301924 84.182182) (xy 152.301917 84.182184)
+				(xy 152.147137 84.246296) (xy 152.007841 84.339371) (xy 151.889371 84.457841) (xy 151.796296 84.597137)
+				(xy 151.732184 84.751917) (xy 151.732182 84.751924) (xy 151.702229 84.902514) (xy 151.6995 84.916233)
+				(xy 145.4005 84.916233) (xy 145.367816 84.751918) (xy 145.303703 84.597137) (xy 145.210626 84.457838)
+				(xy 145.092162 84.339374) (xy 145.038711 84.303659) (xy 144.952862 84.246296) (xy 144.798082 84.182184)
+				(xy 144.798075 84.182182) (xy 144.674288 84.15756) (xy 144.633767 84.1495) (xy 144.466233 84.1495)
+				(xy 144.433728 84.155965) (xy 144.301924 84.182182) (xy 144.301917 84.182184) (xy 144.147137 84.246296)
+				(xy 144.007841 84.339371) (xy 143.889371 84.457841) (xy 143.796296 84.597137) (xy 143.732184 84.751917)
+				(xy 143.732182 84.751924) (xy 143.702229 84.902514) (xy 143.6995 84.916233) (xy 136.71763 84.916233)
+				(xy 136.718034 84.915778) (xy 136.723071 84.910139) (xy 136.733429 84.902514) (xy 136.765395 84.862522)
+				(xy 136.767804 84.85966) (xy 136.801792 84.82134) (xy 136.804103 84.816718) (xy 136.81248 84.803618)
+				(xy 137.167812 84.359091) (xy 137.178338 84.348368) (xy 137.183921 84.343733) (xy 137.212313 84.303617)
+				(xy 137.214885 84.300202) (xy 137.245561 84.261828) (xy 137.248472 84.255174) (xy 137.255859 84.242098)
+				(xy 137.53886 83.842277) (xy 137.548291 83.831384) (xy 137.555283 83.824745) (xy 137.579702 83.784858)
+				(xy 137.582408 83.780754) (xy 137.609421 83.742591) (xy 137.609424 83.742587) (xy 137.61277 83.733538)
+				(xy 137.619059 83.720576) (xy 137.839434 83.36063) (xy 137.847662 83.349635) (xy 137.855921 83.340507)
+				(xy 137.876045 83.301238) (xy 137.878787 83.296356) (xy 137.901813 83.258748) (xy 137.901814 83.258744)
+				(xy 137.901817 83.25874) (xy 137.90531 83.24693) (xy 137.910413 83.234176) (xy 137.911702 83.231661)
+				(xy 138.076907 82.909302) (xy 138.083823 82.898309) (xy 138.093044 82.886166) (xy 138.108614 82.848027)
+				(xy 138.111256 82.842275) (xy 138.130053 82.805602) (xy 138.13326 82.790683) (xy 138.137091 82.778283)
+				(xy 138.257395 82.483636) (xy 138.262905 82.472792) (xy 138.272576 82.457111) (xy 138.283485 82.420654)
+				(xy 138.285859 82.413924) (xy 138.300248 82.378685) (xy 138.302559 82.360415) (xy 138.305079 82.348493)
+				(xy 138.385641 82.079278) (xy 138.389722 82.068687) (xy 138.399036 82.049129) (xy 138.405357 82.014896)
+				(xy 138.407233 82.007124) (xy 138.417208 81.973795) (xy 138.417835 81.952136) (xy 138.419035 81.940838)
+				(xy 138.426485 81.9005) (xy 138.464919 81.692402) (xy 138.467569 81.682197) (xy 138.475505 81.658673)
+				(xy 138.477514 81.627079) (xy 138.478592 81.618366) (xy 138.484344 81.58723) (xy 138.482379 81.562474)
+				(xy 138.482297 81.551938) (xy 138.489796 81.434105) (xy 155.3995 81.434105) (xy 155.3995 81.565894)
+				(xy 155.433606 81.693181) (xy 155.433607 81.693184) (xy 155.433608 81.693186) (xy 155.4995 81.807314)
+				(xy 155.592686 81.9005) (xy 155.706814 81.966392) (xy 155.834105 82.000499) (xy 155.834106 82.0005)
+				(xy 155.834108 82.0005) (xy 155.965894 82.0005) (xy 155.965894 82.000499) (xy 156.093186 81.966392)
+				(xy 156.207314 81.9005) (xy 156.3005 81.807314) (xy 156.366392 81.693186) (xy 156.400499 81.565894)
+				(xy 156.4005 81.565894) (xy 156.4005 81.434106) (xy 156.400499 81.434105) (xy 156.366393 81.306818)
+				(xy 156.366392 81.306814) (xy 156.3005 81.192686) (xy 156.207314 81.0995) (xy 156.09319 81.03361)
+				(xy 156.093181 81.033606) (xy 155.965894 80.9995) (xy 155.965892 80.9995) (xy 155.834108 80.9995)
+				(xy 155.834106 80.9995) (xy 155.706818 81.033606) (xy 155.706809 81.03361) (xy 155.592685 81.0995)
+				(xy 155.4995 81.192685) (xy 155.43361 81.306809) (xy 155.433606 81.306818) (xy 155.3995 81.434105)
+				(xy 138.489796 81.434105) (xy 138.495861 81.338796) (xy 138.498231 81.324356) (xy 138.5005 81.315892)
+				(xy 138.5005 81.268261) (xy 138.500649 81.263562) (xy 138.503674 81.216028) (xy 138.501949 81.20744)
+				(xy 138.5005 81.192868) (xy 138.5005 76.651582) (xy 139.4995 76.651582) (xy 139.4995 77.848417)
+				(xy 139.53029 78.042823) (xy 139.530293 78.042836) (xy 139.591113 78.23002) (xy 139.591115 78.230025)
+				(xy 139.591116 78.230026) (xy 139.680476 78.405405) (xy 139.796172 78.564646) (xy 139.935354 78.703828)
+				(xy 140.094595 78.819524) (xy 140.269974 78.908884) (xy 140.269976 78.908884) (xy 140.269979 78.908886)
+				(xy 140.457163 78.969706) (xy 140.457169 78.969707) (xy 140.457174 78.969709) (xy 140.58678 78.990236)
+				(xy 140.651582 79.0005) (xy 140.651583 79.0005) (xy 159.348418 79.0005) (xy 159.397019 78.992802)
+				(xy 159.542826 78.969709) (xy 159.542833 78.969706) (xy 159.542836 78.969706) (xy 159.73002 78.908886)
+				(xy 159.73002 78.908885) (xy 159.730026 78.908884) (xy 159.905405 78.819524) (xy 160.064646 78.703828)
+				(xy 160.203828 78.564646) (xy 160.319524 78.405405) (xy 160.408884 78.230026) (xy 160.469709 78.042826)
+				(xy 160.5005 77.848417) (xy 160.5005 77.75) (xy 160.5005 77.684108) (xy 160.5005 76.684108) (xy 160.5005 76.651583)
+				(xy 160.469709 76.457174) (xy 160.469707 76.457169) (xy 160.469706 76.457163) (xy 160.408886 76.269979)
+				(xy 160.408884 76.269976) (xy 160.408884 76.269974) (xy 160.319524 76.094595) (xy 160.203828 75.935354)
+				(xy 160.064646 75.796172) (xy 160.064643 75.796169) (xy 160.064641 75.796168) (xy 159.905404 75.680475)
+				(xy 159.73002 75.591113) (xy 159.542836 75.530293) (xy 159.542823 75.53029) (xy 159.348418 75.4995)
+				(xy 159.348417 75.4995) (xy 159.315892 75.4995) (xy 140.815892 75.4995) (xy 140.75 75.4995) (xy 140.651583 75.4995)
+				(xy 140.651582 75.4995) (xy 140.457176 75.53029) (xy 140.457163 75.530293) (xy 140.269979 75.591113)
+				(xy 140.094595 75.680475) (xy 139.935358 75.796168) (xy 139.796168 75.935358) (xy 139.680475 76.094595)
+				(xy 139.591113 76.269979) (xy 139.530293 76.457163) (xy 139.53029 76.457176) (xy 139.4995 76.651582)
+				(xy 138.5005 76.651582) (xy 138.5005 75.815907) (xy 138.500501 75.815904) (xy 138.5005 75.753647)
+				(xy 138.500856 75.746396) (xy 138.506145 75.692686) (xy 138.514186 75.611033) (xy 138.517013 75.596818)
+				(xy 138.555438 75.470144) (xy 138.560984 75.456756) (xy 138.623386 75.340012) (xy 138.631434 75.327968)
+				(xy 138.715409 75.225647) (xy 138.725665 75.215392) (xy 138.821552 75.136703) (xy 138.827984 75.131424)
+				(xy 138.84004 75.123369) (xy 138.956779 75.060975) (xy 138.970174 75.055428) (xy 139.096833 75.017011)
+				(xy 139.111058 75.014182) (xy 139.246421 75.000855) (xy 139.253667 75.0005) (xy 139.315928 75.000503)
+				(xy 139.315932 75.000501) (xy 139.320835 75.000502) (xy 139.32088 75.0005) (xy 149.934108 75.0005)
+				(xy 160.67912 75.0005)
 			)
 		)
 	)

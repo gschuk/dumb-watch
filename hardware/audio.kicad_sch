@@ -3079,6 +3079,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 132.08 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4b2e1d04-6a11-4a7a-b76d-12d9aaa4fb28")
 		)
@@ -3307,6 +3318,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 45.72 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25879"
 			(at 45.72 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3898,6 +3920,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25900"
+			(at 199.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d2e96076-10a4-43a9-bafd-65dd38037c37")
 		)
@@ -4440,6 +4473,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25900"
+			(at 208.28 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3c69910e-1830-405c-abcf-ade84603ed0e")
 		)
@@ -4461,7 +4505,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5081,6 +5125,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 130.81 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4df135e8-3124-4ca0-b7cc-f121fbb5e65a")
 		)
@@ -5215,7 +5270,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5730,7 +5785,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5858,6 +5913,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 171.45 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 171.45 69.85 0)
 			(hide yes)
 			(show_name no)

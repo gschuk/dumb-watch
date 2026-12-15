@@ -7101,6 +7101,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31b5f904-3afe-4bd3-b545-ffdc6083739b")
 		)
@@ -7182,6 +7193,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 196.85 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2699083c-60eb-465f-95b9-f2bb1b95ca43")
 		)
@@ -7253,6 +7275,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 242.57 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 242.57 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7345,6 +7378,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25105"
+			(at 59.69 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "82caee0c-aeab-494d-8729-06e08fd18bbf")
 		)
@@ -7416,6 +7460,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 232.41 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 232.41 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -7744,6 +7799,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C11702"
+			(at 19.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7542c250-dd5b-47b1-b28b-74d699ec66bc")
 		)
@@ -7892,6 +7958,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 179.07 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 179.07 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8127,6 +8204,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 179.07 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 179.07 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8449,6 +8537,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 227.33 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "54920a3e-a8e1-45b4-b149-fea73a17a6bd")
 		)
@@ -8530,6 +8629,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 161.29 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "73890526-fec3-4654-bb2d-9e004430ea3a")
 		)
@@ -8601,6 +8711,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 54.61 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C32949"
 			(at 54.61 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -8921,6 +9042,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d56112db-3ce0-4530-96a9-d6559fac687a")
 		)
@@ -8991,6 +9123,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 125.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9081,6 +9224,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 109.22 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6686c805-c06f-4e08-acdc-0cca2e993bf7")
 		)
@@ -9154,6 +9308,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 134.62 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 134.62 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9461,6 +9626,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 46.99 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec3eef1c-64cc-428a-83f0-57845ae9c3b1")
 		)
@@ -9532,6 +9708,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 267.97 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 267.97 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9861,6 +10048,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C25744"
+			(at 134.62 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fbaea4c4-84e9-4c14-ba97-fc2bf1ee6080")
 		)
@@ -10132,6 +10330,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "162ba54f-1778-4909-9507-075a844ad869")
 		)
@@ -10213,6 +10422,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 161.29 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c627ee4a-6ae0-4f06-baee-89f7efe1d6a1")
 		)
@@ -10283,6 +10503,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10525,6 +10756,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6e8a6448-c1af-4d3d-a4b8-e8fff39a153d")
 		)
@@ -10596,6 +10838,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 109.22 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C23733"
 			(at 109.22 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10764,6 +11017,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 196.85 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "355b3f3e-8aed-4e2b-b4cc-b326e4a1bc40")
 		)
@@ -10836,6 +11100,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 31.75 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C32949"
 			(at 31.75 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11082,6 +11357,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C1525"
+			(at 213.36 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a7f614c3-ffff-4f55-90dc-b50f92643709")
 		)
@@ -11230,6 +11516,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 156.21 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 156.21 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -11480,6 +11777,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 250.19 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 250.19 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -11805,6 +12113,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C23733"
+			(at 87.63 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b12ae777-5308-4182-b41a-46fc659300de")
 		)
@@ -11885,6 +12204,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 46.99 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84213ef2-5f5e-4da4-9995-d4b8ffdffb93")
 		)
@@ -11956,6 +12286,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 250.19 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 250.19 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -12680,6 +13021,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47d189bf-7829-4b7f-b92d-b47ec2f4e6ea")
 		)
@@ -12752,6 +13104,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 19.05 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C11702"
 			(at 19.05 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -12842,6 +13205,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C11702"
+			(at 43.18 165.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8801b011-c0c2-4ea4-b2c1-0b20b2fedc53")
 		)
@@ -12913,6 +13287,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 214.63 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C1525"
 			(at 214.63 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13002,6 +13387,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d7fed5fd-d26e-4bc6-bd4c-6041c63d13c7")
 		)
@@ -13072,6 +13468,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 138.43 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13152,6 +13559,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 119.38 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 119.38 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -13552,6 +13970,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C23733"
+			(at 59.69 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "05629c38-8fc4-4d1b-bb37-76a58b4d54e9")
 		)
@@ -13623,6 +14052,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 234.95 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 234.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13789,6 +14229,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ff0147b3-e782-40ab-9a9c-1d056506978f")
 		)
@@ -13859,6 +14310,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 129.54 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C473051"
+			(at 129.54 115.57 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13940,6 +14402,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 19.05 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C25744"
 			(at 19.05 26.67 0)
 			(hide yes)
 			(show_name no)
