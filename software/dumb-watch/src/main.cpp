@@ -1,6 +1,7 @@
 #include <Arduino.h> // ugh,... würde gerne die pico sdk ausprobieren aber das wird wohl einfacher/schneller sein
 #include <Wire.h>
 #include <I2S.h>
+#include <lvgl.h>
 
 #define TEST_STATE_MCU_FLASH 1
 #define TEST_STATE_BASIC_FUNCTIONAL_TEST 2
@@ -88,6 +89,12 @@ Adafruit_MMC5603 mmc = Adafruit_MMC5603(12345);
 I2S i2s(INPUT);
 
 uint8_t btn_0 = 24, btn_1 = 25;
+
+static void lv_log_print_g_cb(lv_log_level_t level, const char *buf)
+{
+    LV_UNUSED(level);
+    Serial.write(buf);
+}
 
 void read_imu()
 {
@@ -409,6 +416,9 @@ void setup()
     // to be restarted by clearing the STOP bit. Let's do this to ensure
     // the RTC is running
     rtc.start();
+
+    // set log for lv
+    lv_log_register_print_cb(lv_log_print_g_cb);
 
     task_handler.add_task(read_imu);
     task_handler.add_task(read_date);
